@@ -126,7 +126,7 @@ auto-data-report/
 
 ## 👤 Author
 
-**Your Name**  
+**Fiona Samuel**  
 ML + MLOps Engineer  
 [LinkedIn](https://linkedin.com/in/YOUR_PROFILE) · [GitHub](https://github.com/YOUR_USERNAME)
 
